@@ -6,8 +6,8 @@ Analysis of global CO₂ emissions (1965–2022) using the [Our World in Data CO
 
 | Notebook | Description |
 | --- | --- |
-| `task_2_-_EDA.ipynb` | Cleaning, data quality checks, trends, outliers, hypothesis tests |
-| `task_3_-_Data_Visualization.ipynb` | Static and interactive charts, dashboard, key insights |
+| `task_-_EDA.ipynb` | Cleaning, data quality checks, trends, outliers, hypothesis tests |
+| `task_-_Data_Visualization.ipynb` | Static and interactive charts, dashboard, key insights |
 
 ## Key Findings
 
